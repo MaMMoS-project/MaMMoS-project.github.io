@@ -8,17 +8,17 @@ version = "0.1.0"
 [tasks]
 
 [dependencies]
-python = ">=3.14.7,<3.15"
-mammos-units = ">=0.3.2,<0.4"
-sphinx = ">=9.1.0,<10"
-pydata-sphinx-theme = ">=0.22.0,<0.23"
-pytest = ">=9.1.1,<10"
+python = ">=3.14.11,<3.15"
+mammos-units = ">=0.3.3,<0.4"
+sphinx = ">=9.2.0,<10"
+pydata-sphinx-theme = ">=0.25.0,<0.26"
+pytest = ">=9.2.0,<10"
 pyexecjs = ">=1.5.1,<2"
-sphinx-design = ">=0.7.0,<0.8"
-nodejs = ">=20"
-mammos-analysis = ">=0.6.0,<0.7"
-mammos-entity = ">=0.14.0,<0.15"
-bokeh = ">=3.9.2,<4"
+sphinx-design = ">=0.8.0,<0.9"
+nodejs = ">=26.14.0,<26.15"
+mammos-analysis = ">=0.7.0,<0.8"
+mammos-entity = ">=0.15.0,<0.16"
+bokeh = ">=3.10.2,<4"
 pyyaml = ">=6.0.3,<7"
 
 [pypi-dependencies]
