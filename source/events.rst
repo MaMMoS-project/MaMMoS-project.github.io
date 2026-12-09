@@ -151,7 +151,7 @@ To be scheduled
 - 28–29 April 2026, Max Planck Computing and Data Facility, Garching (First edition).
 
 4. **Agentic AI for Science**
-^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 AI agents are reshaping the way scientific research is conducted. Unlike traditional AI tools, agents can plan, reason across multiple sources, and carry complex tasks through many steps autonomously, from literature review and data analysis to code development and simulation workflows. This workshop brings together researchers, research software engineers, and industry partners to explore the current state and future potential of agentic AI in science.
 
