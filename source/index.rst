@@ -333,3 +333,85 @@ S\. J\. R\. Holt *et al.*, “Virtual experiments in computational magnetism wit
 A\. Vishina *et al.*, “MFe\ :sub:`6`\X\ :sub:`4`\ system (M = Mg, Sc, Zr; X = Al, Si, P, Ga, Ge, In, Sn, Sb) as possible ‘gap’ magnets,” *Science and Technology of Advanced Materials*, vol. 26, no. 1, Art. no. 2527024, 2025, doi: `10.1080/14686996.2025.2527024 <https://doi.org/10.1080/14686996.2025.2527024>`__.
 
 S\. J\. R\. Holt *et al.*, “Discretization Anisotropy in Finite Difference Micromagnetic Simulations,” *IEEE Transactions on Magnetics*, vol. 61, no. 11, pp. 1–5, 2025, doi: `10.1109/TMAG.2025.3604525 <https://doi.org/10.1109/TMAG.2025.3604525>`__.
+
+Webinars and Tutorials
+----------------------
+
+Explore MaMMoS tools and methods through recorded webinars, lectures
+and hands-on tutorials. These resources provide practical guidance on
+scientific workflows, reproducible software environments, data
+interoperability and the use of ontologies in scientific research.
+
+MaMMoS Webinar Series
+~~~~~~~~~~~~~~~~~~~~~
+
+The MaMMoS webinar series, organised in collaboration with the
+European Materials Modelling Council (EMMC), introduces selected
+tools and methods developed and used within the project.
+
+
+**Webinar 1 – Generating machine-readable workflow diagrams with mochada_kit**
+
+Speaker: Dr Thomas G. Woodcock (IFW Dresden)
+
+Date: 25 November 2025
+
+An introduction to generating standardised, machine-readable materials
+modelling and characterisation workflow diagrams (MODA and CHADA)
+using the Python package ``mochada_kit``.
+
+`Video recording <https://youtu.be/SsaMwRiFmLg>`__ |
+`Event details <https://emmc.eu/events/mammos-werbinar-series-web-1/>`__ |
+`mochada_kit <https://github.com/MaMMoS-project/mochada_kit>`__
+
+
+**Webinar 2 – Making research outputs FAIRer with reproducible software installation (and pixi)**
+
+Speaker: Prof. Hans Fangohr (MPSD)
+
+Date: 16 December 2025
+
+An introduction to reproducible software environments and dependency
+management using pixi, supporting the reproducibility and reusability
+of scientific results.
+
+`Video recording <https://youtu.be/SnADYRk-ZZ0>`__ |
+`Event details <https://emmc.eu/events/mammos-werbinar-series-web-2/>`__ |
+`pixi <https://pixi.sh/>`__
+
+
+**Webinar 3 – Practical use of ontology labels with mammos-entity**
+
+Speaker: Prof. Hans Fangohr (MPSD)
+
+Date: 30 November 2026
+
+A practical demonstration of how ontology labels, physical units
+and numerical values can be combined using ``mammos-entity``
+to make scientific data machine-readable, interoperable and reusable.
+
+`Video recording <https://youtu.be/h7jla2V8gEM>`__ |
+`Event details <https://emmc.eu/events/mammos-webinar-series-web-3/>`__ |
+`mammos-entity <https://github.com/MaMMoS-project/mammos-entity>`__ |
+`Examples <https://mammos-project.github.io/mammos/examples/mammos-entity/index.html>`__
+
+
+Lectures and Hands-on Tutorials
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Entities in scientific workflows**
+
+Speaker: Prof. Hans Fangohr
+
+European School on Magnetism (ESM), Uppsala, Sweden, August 2026.
+
+An introductory lecture and hands-on tutorial on working with
+physical quantities, units, ontology labels and entities in scientific
+Python workflows using ``mammos-entity``. The accompanying Jupyter
+notebooks demonstrate how to create, process, store and exchange
+scientific data enriched with semantic metadata.
+
+`Video recording <https://magnetism.eu/362-recordings.htm>`__ |
+`Lecture slides <https://magnetism.eu/esm/2026/slides/esm2026-fangohr-slides.pdf>`__ |
+`Tutorial notebooks <https://github.com/fangohr/2026-08-tutorial-entities-european-school-on-magnetism>`__ |
+`Run notebooks online <https://mybinder.org/v2/gh/fangohr/2026-08-tutorial-entities-european-school-on-magnetism/HEAD?urlpath=%2Fdoc%2Ftree%2Fnotebooks/index.ipynb>`__
