@@ -304,3 +304,32 @@ Acknowledgments
    :target: https://zulip.com/
 
 Project MaMMoS is sponsored by `Zulip <https://zulip.com>`__. `Zulip <https://zulip.com>`__ is an organised team chat app designed for efficient communication, and used for project communication and software development within MaMMoS.
+
+Publications
+------------
+
+H\. Fangohr *et al.*, “Towards a MAgnetic Multiscale MOdelling Suite (MaMMoS),” *IEEE Transactions on Magnetics*, pp. 1–1, 2026, doi: `10.1109/TMAG.2026.3689962 <https://doi.org/10.1109/TMAG.2026.3689962>`__.
+
+W\. Rigaut *et al.*, “An Experimental High-Throughput Approach for the Screening of Hard Magnet Materials,” *Advanced Engineering Materials*, vol. 28, no. 14, Art. no. e70884, 2026, doi: `10.1002/adem.70884 <https://doi.org/10.1002/adem.70884>`__.
+
+A\. Vishina *et al.*, “New insights into the magnetism of DyCo\ :sub:`5`\,” *Acta Materialia*, vol. 312, Art. no. 122223, 2026, doi: `10.1016/j.actamat.2026.122223 <https://doi.org/10.1016/j.actamat.2026.122223>`__.
+
+M\. P\. Adams *et al.*, “Angular anisotropy landscape of vortex ensembles in polarized small-angle neutron scattering,” *Physical Review Research*, vol. 8, Art. no. 023328, 2026, doi: `10.1103/1sl5-s875 <https://doi.org/10.1103/1sl5-s875>`__.
+
+M\. P\. Adams *et al.*, “Reduced vortex descriptors linking polycrystallinity in magnetic nanoparticles with polarized magnetic small-angle neutron scattering,” *Physical Review Research*, vol. 8, Art. no. 043133, 2026, doi: `10.1103/mhfg-6sjm <https://doi.org/10.1103/mhfg-6sjm>`__.
+
+K\. Zulfiqar *et al.*, “Eigenmodes of synthetic antiferromagnetic skyrmions,” *Scientific Reports*, vol. 16, Art. no. 35761, 2026, doi: `10.1038/s41598-026-77531-4 <https://doi.org/10.1038/s41598-026-77531-4>`__.
+
+S\. J\. R\. Holt *et al.*, “Beyond Stoner–Wohlfarth: Machine-Learning Models and Symbolic Regression of Hard-Magnet Properties,” *arXiv preprint*, 2026, doi: `10.48550/arXiv.2607.29249 <https://doi.org/10.48550/arXiv.2607.29249>`__.
+
+W\. Hortschitz *et al.*, “A Community-Developed Domain Ontology for Magnetic Materials,” *arXiv preprint*, 2026, doi: `10.48550/arXiv.2609.11464 <https://doi.org/10.48550/arXiv.2609.11464>`__.
+
+M\. P\. Adams, “SO(3)-Covariant Formulation and Identifiability Limits in Powder-Averaged Magnetic Small-Angle Neutron Scattering,” *arXiv preprint*, 2026, doi: `10.48550/arXiv.2612.02265 <https://doi.org/10.48550/arXiv.2612.02265>`__.
+
+C\. Abert *et al.*, “NeuralMag: an open-source nodal finite-difference code for inverse micromagnetics,” *npj Computational Materials*, vol. 11, Art. no. 193, 2025, doi: `10.1038/s41524-025-01688-1 <https://doi.org/10.1038/s41524-025-01688-1>`__.
+
+S\. J\. R\. Holt *et al.*, “Virtual experiments in computational magnetism with mag2exp,” *npj Computational Materials*, vol. 11, Art. no. 201, 2025, doi: `10.1038/s41524-025-01686-3 <https://doi.org/10.1038/s41524-025-01686-3>`__.
+
+A\. Vishina *et al.*, “MFe\ :sub:`6`\X\ :sub:`4`\ system (M = Mg, Sc, Zr; X = Al, Si, P, Ga, Ge, In, Sn, Sb) as possible ‘gap’ magnets,” *Science and Technology of Advanced Materials*, vol. 26, no. 1, Art. no. 2527024, 2025, doi: `10.1080/14686996.2025.2527024 <https://doi.org/10.1080/14686996.2025.2527024>`__.
+
+S\. J\. R\. Holt *et al.*, “Discretization Anisotropy in Finite Difference Micromagnetic Simulations,” *IEEE Transactions on Magnetics*, vol. 61, no. 11, pp. 1–5, 2025, doi: `10.1109/TMAG.2025.3604525 <https://doi.org/10.1109/TMAG.2025.3604525>`__.
