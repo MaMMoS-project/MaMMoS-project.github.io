@@ -153,18 +153,25 @@ MaMMoS Webinar Series
 Since January 2024, the Horizon MaMMoS project has been developing a multiscale modelling suite to help design and optimise magnetic materials and devices.
 We’re now sharing early results and tools through two introductory webinars.
 
-Webinar 1 — Generating machine-readable workflow diagrams with mochada_kit
+Webinar 1 — `Generating machine-readable workflow diagrams with mochada_kit <https://youtu.be/SsaMwRiFmLg?si=47tMKEERUIHs-1DK>`__
 
 Speaker: Dr Thomas G. Woodcock
 
-Details: https://emmc.eu/events/mammos-werbinar-series-web-1
+Details: https://emmc.eu/events/mammos-werbinar-series-web-1/
 
 
-Webinar 2 — Making research outputs FAIRer with reproducible software installation (and pixi)
+Webinar 2 — `Making research outputs FAIRer with reproducible software installation (and pixi) <https://youtu.be/SnADYRk-ZZ0?si=47Ho6hsoNQKhH2q4>`__
 
 Speaker: Prof Hans Fangohr
 
 Details: https://emmc.eu/events/mammos-werbinar-series-web-2/
+
+
+Webinar 3 — `Practical use of ontology labels with mammos-entity <https://youtu.be/h7jla2V8gEM?si=En1Pq_5IUeSY5B5y>`__
+
+Speaker: Prof Hans Fangohr
+
+Details: https://emmc.eu/events/mammos-webinar-series-web-3/
 
 
 .. image:: _static/MaMMoS_Webinars.png
