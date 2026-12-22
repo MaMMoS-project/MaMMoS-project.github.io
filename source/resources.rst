@@ -7,10 +7,6 @@ Resources
     Deliverable 4.2: Initial set of simulation data. June 2025.
 `Definition of benchmark <https://keeper.mpdl.mpg.de/d/3e5920c1c1364dc7b409/>`__
     Deliverable 6.2: Definition of benchmark. December 2025.
-`Pixi tutorial <https://keeper.mpdl.mpg.de/d/d4b6932606f64a6497fa/>`__
-    Introduction to the tool `Pixi <https://pixi.sh>`__ for software environment and package management. Contains a recording of the presentation, slides and code snippets. May 2025.
-`Git and GitHub tutorial <https://keeper.mpdl.mpg.de/d/0ef5f6c84d154bf9aad3/>`__
-    Introduction to the tools `Git <https://git-scm.com/>`__ for version control and `GitHub <https://github.com/>`__ for collaborative development. Contains a recording of the presentation and the slides. December 2025.
 `CHADA diagram <https://keeper.mpdl.mpg.de/f/8e3bdc8ed4e74b0aacf8/?dl=1>`__
     Deliverable 3.1 CHADA Diagrams. June 2024.
 `MODA diagram <https://keeper.mpdl.mpg.de/f/308624a4e27a4f1ea7aa/?dl=1>`__
@@ -61,7 +57,8 @@ European Materials Modelling Council (EMMC), introduces selected
 tools and methods developed and used within the project.
 
 
-**Webinar 1 – Generating machine-readable workflow diagrams with mochada_kit**
+Webinar 1 – Generating machine-readable workflow diagrams with mochada_kit
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Speaker: Dr Thomas G. Woodcock (IFW Dresden)
 
@@ -76,7 +73,8 @@ using the Python package ``mochada_kit``.
 `mochada_kit <https://github.com/MaMMoS-project/mochada_kit>`__
 
 
-**Webinar 2 – Making research outputs FAIRer with reproducible software installation (and pixi)**
+Webinar 2 – Making research outputs FAIRer with reproducible software installation (and pixi)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Speaker: Prof. Hans Fangohr (MPSD)
 
@@ -91,7 +89,8 @@ of scientific results.
 `pixi <https://pixi.sh/>`__
 
 
-**Webinar 3 – Practical use of ontology labels with mammos-entity**
+Webinar 3 – Practical use of ontology labels with mammos-entity
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Speaker: Prof. Hans Fangohr (MPSD)
 
@@ -110,7 +109,46 @@ to make scientific data machine-readable, interoperable and reusable.
 Lectures and Hands-on Tutorials
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Entities in scientific workflows**
+Pixi tutorial
+^^^^^^^^^^^^^
+
+Speaker: Dr. Andrea Petrocchi
+
+MaMMoS internal training, May 2025.
+
+An introduction to ``pixi`` for software environment and package
+management. The tutorial demonstrates how to create and manage
+reproducible software environments for scientific workflows.
+The accompanying materials include a video recording, presentation
+slides and code snippets.
+
+`Video recording <https://keeper.mpdl.mpg.de/f/62d42adfe58e4ab78afe/>`__ |
+`Lecture slides <https://keeper.mpdl.mpg.de/f/b1b97699e6d94015ae88/>`__ |
+`Tutorial notebook <https://keeper.mpdl.mpg.de/f/e87f04fb24f54206901c/>`__ |
+`License <https://keeper.mpdl.mpg.de/f/d7b65a25bc1f4bd8a5d4/>`__ |
+`Pixi documentation <https://pixi.sh/>`__
+
+Git and GitHub tutorial
+^^^^^^^^^^^^^^^^^^^^^^^
+
+Speaker: Dr. Andrea Petrocchi
+
+MaMMoS internal training, December 2025.
+
+An introduction to Git for version control and GitHub for
+collaborative software development. The tutorial introduces tools
+for managing source code and supporting collaborative and
+reproducible scientific workflows. The accompanying materials
+include a video recording and presentation slides.
+
+`Video recording <https://keeper.mpdl.mpg.de/f/dc1cfd1e58be4550a3a2/>`__ |
+`Lecture slides <https://keeper.mpdl.mpg.de/f/58f642be3c454e40a084/>`__ |
+`License <https://keeper.mpdl.mpg.de/f/b2707bb5274e44d797ab/>`__ |
+`Git documentation <https://git-scm.com/>`__ |
+`GitHub documentation <https://docs.github.com/>`__
+
+Entities in scientific workflows
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Speaker: Prof. Hans Fangohr
 
