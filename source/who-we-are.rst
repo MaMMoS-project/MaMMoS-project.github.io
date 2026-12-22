@@ -107,7 +107,7 @@ Team
     "`Felix Lasthofer <https://www.donau-uni.ac.at/de/universitaet/organisation/mitarbeiterinnen/person/4295344824>`_", "UWK Krems"
     "Gotthard Rieger", "Siemens AG"
     "`Hans Fangohr <https://www.mpsd.mpg.de/person/109584>`_", "MPSD"
-    "`Harald Özelt <http://wwwpub.donau-uni.ac.at/de/universitaet/organisation/mitarbeiterinnen/person/4295273246>`_", "UKW"
+    "`Harald Özelt <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295273246>`_", "UWK Krems"
     "`Heike Herper <https://www.uu.se/en/contact-and-organisation/staff?query=N11-709>`_", "Uppsala University"
     "Jonas Winkler", "IFW Dresden"
     "`Jörg Buschbeck <https://www.linkedin.com/in/j%C3%B6rg-buschbeck-96305931/>`_", "Siemens AG"
