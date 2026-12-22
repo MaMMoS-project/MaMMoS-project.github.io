@@ -60,7 +60,7 @@ tools and methods developed and used within the project.
 Webinar 1 – Generating machine-readable workflow diagrams with mochada_kit
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Speaker: Dr Thomas G. Woodcock (IFW Dresden)
+Speaker: Dr. Thomas G. Woodcock (IFW Dresden)
 
 Date: 25 November 2025
 
@@ -112,7 +112,7 @@ Lectures and Hands-on Tutorials
 Pixi tutorial
 ^^^^^^^^^^^^^
 
-Speaker: Dr. Andrea Petrocchi
+Speaker: Dr. Andrea Petrocchi (MPSD)
 
 MaMMoS internal training, May 2025.
 
@@ -131,7 +131,7 @@ slides and code snippets.
 Git and GitHub tutorial
 ^^^^^^^^^^^^^^^^^^^^^^^
 
-Speaker: Dr. Andrea Petrocchi
+Speaker: Dr. Andrea Petrocchi (MPSD)
 
 MaMMoS internal training, December 2025.
 
@@ -150,7 +150,7 @@ include a video recording and presentation slides.
 Entities in scientific workflows
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Speaker: Prof. Hans Fangohr
+Speaker: Prof. Hans Fangohr (MPSD)
 
 European School on Magnetism (ESM), Uppsala, Sweden, August 2026.
 
