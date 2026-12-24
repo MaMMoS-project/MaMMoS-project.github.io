@@ -59,10 +59,10 @@ results of the project and to increase awareness for the benefits of data integr
 modelling for the development of materials for the European Green Deal.
 
 
-`University for Continuing Education Krems - Austria <https://www.donau-uni.ac.at/en.html>`_
+`University for Continuing Education Krems <https://www.donau-uni.ac.at/en.html>`_
 --------------------------------------------------------------------------------------------
 
-**Information:** The University for Continuing Education Krems (UWK Krems) is an Austrian university specializing in further
+**Information:** The University for Continuing Education Krems (UWK) is an Austrian university specializing in further
 education for working professionals. The Department for Integrated Sensor Systems is located in Wiener Neustadt,
 Lower Austria.
 
@@ -91,21 +91,21 @@ Team
     :widths: 50, 100
 
     "`Alena Vishina <https://www.uu.se/en/contact-and-organisation/staff?query=N18-2312>`_", "UU"
-    "`Alexander Kovacs <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295279727>`_", "UWK Krems"
+    "`Alexander Kovacs <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295279727>`_", "UWK"
     "`Andre Dias <https://www.linkedin.com/in/andreluisbd/>`_", "CNRS"
     "`Andrea Petrocchi <https://www.mpsd.mpg.de/person/135275/2736>`_", "MPSD"
     "`Andreas Marek <https://www.mpcdf.mpg.de/person/110526>`_", "MPCDF"
-    "Anna Kosogor", "UWK Krems"
+    "Anna Kosogor", "UWK"
     "`Christina Winkler <https://www.mpcdf.mpg.de/person/134707/2825>`_", "MPCDF"
-    "Claas Fillies", "UWK Krems"
+    "Claas Fillies", "UWK"
     "`Didier Dufeu <https://magnetometrie.cnrs.fr/utilisateurs/ddufeu/>`_", "CNRS"
     "`Edgar Bonet <https://www.researchgate.net/profile/Edgar-Bonet>`_", "CNRS"
-    "Felix Lasthofer", "UWK Krems"
+    "Felix Lasthofer", "UWK"
     "Gotthard Rieger", "Siemens AG"
     "`Hans Fangohr <https://www.mpsd.mpg.de/person/109584>`_", "MPSD"
-    "`Harald Özelt <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295273246>`_", "UWK Krems"
+    "`Harald Özelt <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295273246>`_", "UWK"
     "`Heike Herper <https://www.uu.se/en/contact-and-organisation/staff?query=N11-709>`_", "UU"
-    "`Johann Fischbacher <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295273241>`_", "UWK Krems"
+    "`Johann Fischbacher <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295273241>`_", "UWK"
     "Jonas Winkler", "IFW Dresden"
     "`Jörg Buschbeck <https://www.linkedin.com/in/j%C3%B6rg-buschbeck-96305931/>`_", "Siemens AG"
     "`Lukas Fink <https://www.linkedin.com/in/dr-lukas-fink-507159236/>`_", "CNRS"
@@ -113,17 +113,17 @@ Team
     "`Michael Adams <https://www.mpsd.mpg.de/person/164742/2736>`_", "MPSD"
     "`Nora Dempsey <https://www.cnrs.fr/en/person/nora-dempsey>`_", "NEEL, CNRS"
     "`Nur Hasan <https://www.uu.se/en/contact-and-organisation/staff?query=N24-921>`_", "UU"
-    "`Oleksandr Hrushko <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295346309>`_", "UWK Krems"
+    "`Oleksandr Hrushko <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295346309>`_", "UWK"
     "`Olle Eriksson <https://www.uu.se/en/contact-and-organisation/staff?query=AA120>`_", "UU"
     "`Panpan Zhao <https://www.researchgate.net/profile/Panpan-Zhao-3>`_", "IFW Dresden"
     "`Sam Holt <https://www.mpsd.mpg.de/person/124786>`_", "MPSD"
-    "`Santa Pile <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295356629>`_", "UWK Krems"
+    "`Santa Pile <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295356629>`_", "UWK"
     "`Stefan Tibus <https://www.linkedin.com/in/stefantibus/>`_", "Robert Bosch GmbH"
     "`Stephane Grenier <https://www.linkedin.com/in/st%C3%A9phane-grenier-158b2221b/>`_", "CNRS"
     "`Swapneel Pathak <https://www.mpsd.mpg.de/person/122138/2736>`_", "MPSD"
     "`Thibaut Devillers <https://www.linkedin.com/in/thibaut-devillers-5b92065/>`_", "NEEL, CNRS"
     "`Thomas George Woodcock <https://www.ifw-dresden.de/about-us/people/dr-thomas-george-woodcock/>`_", "IFW Dresden"
-    "`Thomas Schrefl <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295258603>`_", "UWK Krems"
+    "`Thomas Schrefl <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295258603>`_", "UWK"
     "`Timoteo Colnaghi <https://www.mpcdf.mpg.de/person/110573>`_", "MPCDF"
-    "`Ulrike Lachner <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295261281>`_", "UWK Krems"
-    "`Wilfried Hortschitz <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295237097>`_", "UWK Krems"
+    "`Ulrike Lachner <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295261281>`_", "UWK"
+    "`Wilfried Hortschitz <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295237097>`_", "UWK"
