@@ -27,19 +27,10 @@ modelling.
 `Max-Planck-Gesellschaft <https://www.mpg.de/en>`_
 -------------------------------------------------------
 
-**Information:** The Max Planck Society (MPG) participates in MaMMoS through the Max Planck Institute for the Structure and Dynamics of Matter (MPSD) in Hamburg and the Max Planck Computing and Data Facility (MPCDF).
-
-MPSD conducts fundamental research on the structure and dynamics of matter using experimental, theoretical and computational methods, with expertise in scientific software development and open science.
-
-MPCDF is a central competence centre of the Max Planck Society for computational and data sciences, providing expertise in high-performance computing, artificial intelligence, machine learning and data analytics, as well as computational infrastructure and data management services.
+**Information:** The Max Planck Society (MPG) participates in MaMMoS through the Max Planck Institute for the Structure and Dynamics of Matter (MPSD) in Hamburg and the Max Planck Computing and Data Facility (MPCDF). MPSD conducts fundamental research on the structure and dynamics of matter using experimental, theoretical and computational methods, with expertise in scientific software development and open science. MPCDF is a central competence centre of the Max Planck Society for computational and data sciences, providing expertise in high-performance computing, artificial intelligence, machine learning and data analytics, as well as computational infrastructure and data management services.
 
 **Role in the Project:** MPG leads the work packages Software Framework and Development (WP2) and Data Fusion & AI,
-Verification & Validation (WP5).
-
-MPSD leads the development of the MaMMoS software framework, connecting modelling tools across different length scales and enabling
-reproducible, interoperable and extensible scientific workflows. Its activities include software engineering, testing, packaging, distribution, documentation and user training.
-
-MPCDF contributes expertise in artificial intelligence and machine learning for integrating experimental and simulation data, correcting systematic simulation errors, predicting missing data and developing predictive models for magnetic material properties. MPCDF also provides access to high-performance computing infrastructure.
+Verification & Validation (WP5). MPSD leads the development of the MaMMoS software framework, connecting modelling tools across different length scales and enabling reproducible, interoperable and extensible scientific workflows. Its activities include software engineering, testing, packaging, distribution, documentation and user training. MPCDF contributes expertise in artificial intelligence and machine learning for integrating experimental and simulation data, correcting systematic simulation errors, predicting missing data and developing predictive models for magnetic material properties. MPCDF also provides access to high-performance computing infrastructure.
 
 
 `Robert Bosch GmbH <https://www.bosch.com/>`_
