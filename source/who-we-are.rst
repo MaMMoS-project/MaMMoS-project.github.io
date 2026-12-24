@@ -2,13 +2,13 @@ Who we are
 ==========
 
 
-`CNRS Grenoble <https://www.cnrs.fr/en/the-cnrs>`_
+`French National Centre for Scientific Research <https://www.cnrs.fr/en/the-cnrs>`_
 --------------------------------------------------
 
-**Information:** The French National Centre for Scientific Research is the French state research organization and
+**Information:** The French National Centre for Scientific Research (CNRS) is the French state research organization and
 is the largest fundamental science agency in Europe. 
 
-**Role in the Project:** The French National Centre for Scientific Research leads workpackage Multi-scale
+**Role in the Project:** CNRS leads workpackage Multi-scale
 Characterisation. CNRS will Provide experimental data for correcting systematic errors of simulations with
 machine learning and for validating multiscale simulations including structural data, magnetic data and device
 level performance.
