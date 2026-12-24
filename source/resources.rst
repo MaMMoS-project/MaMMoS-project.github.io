@@ -1,16 +1,72 @@
 Resources
 =========
 
-`Initial characterisation data <https://keeper.mpdl.mpg.de/d/eb6cd576c59c4508a41d/>`__
-    Deliverable 3.2: Initial characterisation data. June 2025.
-`Initial set of simulation data <https://keeper.mpdl.mpg.de/d/3fca0cd22950465aaf6e/>`__
-    Deliverable 4.2: Initial set of simulation data. June 2025.
-`Definition of benchmark <https://keeper.mpdl.mpg.de/d/3e5920c1c1364dc7b409/>`__
-    Deliverable 6.2: Definition of benchmark. December 2025.
-`CHADA diagram <https://keeper.mpdl.mpg.de/f/8e3bdc8ed4e74b0aacf8/?dl=1>`__
-    Deliverable 3.1 CHADA Diagrams. June 2024.
-`MODA diagram <https://keeper.mpdl.mpg.de/f/308624a4e27a4f1ea7aa/?dl=1>`__
-    Deliverable 4.1 MODA Diagrams. June 2024.
+Deliverables
+------------
+
+.. list-table::
+   :header-rows: 1
+   :widths: 10 25 50 15
+
+   * - Number
+     - Deliverable name
+     - Short description
+     - Delivery date
+
+   * - D1.1
+     - `Data management plan <https://keeper.mpdl.mpg.de/f/f314bada8c204f1281aa/>`__
+     - Data management plan
+     - June 2024
+
+   * - D3.1
+     - `CHADA diagrams <https://keeper.mpdl.mpg.de/f/4eb45b0fa2b146fc8a25/>`__
+     - CHADA tables for all characterisation in MaMMoS
+     - June 2024
+
+   * - D4.1
+     - `MODA diagrams <https://keeper.mpdl.mpg.de/f/ad0ad594b71c4320a327/>`__
+     - MODA tables for all simulations in MaMMoS
+     - June 2024
+
+   * - D7.1
+     - `Dissemination plan <https://keeper.mpdl.mpg.de/f/e04d4cc258a14a88a4b2/>`__
+     - Plan for Dissemination, Exploitation and Communication
+     - June 2024
+
+   * - D5.1
+     - `Magnetic materials ontology <https://keeper.mpdl.mpg.de/f/0741edec51ec4a23a8ab/>`__
+     - Summary report of magnetic materials ontology
+     - December 2024
+
+   * - D6.1
+     - `EU integration <https://keeper.mpdl.mpg.de/f/f18478745a424920b0a5/>`__
+     - Strategies to achieve integration of software and data to EU materials platforms
+     - December 2024
+
+   * - D2.1
+     - `Software components <https://keeper.mpdl.mpg.de/f/6cd1e4d15c8c4e66bccc/>`__
+     - Release of the first MaMMoS version with reduced functionality
+     - June 2025
+
+   * - D3.2
+     - `Initial characterisation data <https://keeper.mpdl.mpg.de/f/4cd748e44896436088ba/>`__
+     - Publication of the characterisation data in an existing database
+     - June 2025
+
+   * - D4.2
+     - `Initial set of simulation data <https://keeper.mpdl.mpg.de/f/978544b97b23434eae19/>`__
+     - Publication of the simulation data in an existing database
+     - June 2025
+
+   * - D6.2
+     - `Definition of benchmarks <https://keeper.mpdl.mpg.de/f/02df2a81c83d4dc1b3b5/>`__
+     - Detailed description of benchmarks for two use cases
+     - June 2025
+
+   * - D7.2
+     - `Exploitation Roadmap <https://keeper.mpdl.mpg.de/f/6e5977ddc6464863843f/>`__
+     - Summary of planned exploitation activities
+     - June 2025
 
 Publications
 ------------
