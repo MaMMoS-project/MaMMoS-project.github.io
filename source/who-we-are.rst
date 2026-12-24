@@ -14,10 +14,10 @@ machine learning and for validating multiscale simulations including structural 
 level performance.
 
 
-`Leibniz IFW - Dresden <https://www.ifw-dresden.de/>`_
+`Leibniz Institute for Solid State and Materials Research <https://www.ifw-dresden.de/>`_
 ------------------------------------------------------
 
-**Information:** The Leibniz Institute for Solid State and Materials Research Dresden is a non-university
+**Information:** The Leibniz Institute for Solid State and Materials Research Dresden (IFW Dresden) is a non-university
 research institute and a member of the Leibniz Association. It conducts materials science on a scientific basis.
 
 **Role in the Project:** Leibniz IFW Dresden participates in multi-scale characterization and multi-scale
