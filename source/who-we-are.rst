@@ -27,36 +27,19 @@ modelling.
 `Max-Planck-Gesellschaft <https://www.mpg.de/en>`_
 -------------------------------------------------------
 
-**Information:** The Max Planck Society (MPG) participates in MaMMoS
-through the `Max Planck Institute for the Structure and Dynamics of Matter
-(MPSD) <https://www.mpsd.mpg.de/en>`_ in Hamburg and the
-`Max Planck Computing and Data Facility (MPCDF) <https://www.mpcdf.mpg.de/>`_
-in Garching.
+**Information:** The Max Planck Society (MPG) participates in MaMMoS through the Max Planck Institute for the Structure and Dynamics of Matter (MPSD) in Hamburg and the Max Planck Computing and Data Facility (MPCDF).
 
-MPSD conducts fundamental research on the structure and dynamics of matter
-using experimental, theoretical and computational methods, with expertise
-in scientific software development and open science.
+MPSD conducts fundamental research on the structure and dynamics of matter using experimental, theoretical and computational methods, with expertise in scientific software development and open science.
 
-MPCDF is a central competence centre of the Max Planck Society for
-computational and data sciences, providing expertise in high-performance
-computing, artificial intelligence, machine learning and data analytics,
-as well as computational infrastructure and data management services.
+MPCDF is a central competence centre of the Max Planck Society for computational and data sciences, providing expertise in high-performance computing, artificial intelligence, machine learning and data analytics, as well as computational infrastructure and data management services.
 
-**Role in the Project:** MPG leads the work packages
-Software Framework and Development (WP2) and Data Fusion & AI,
+**Role in the Project:** MPG leads the work packages Software Framework and Development (WP2) and Data Fusion & AI,
 Verification & Validation (WP5).
 
-MPSD leads the development of the MaMMoS software framework,
-connecting modelling tools across different length scales and enabling
-reproducible, interoperable and extensible scientific workflows.
-Its activities include software engineering, testing, packaging,
-distribution, documentation and user training.
+MPSD leads the development of the MaMMoS software framework, connecting modelling tools across different length scales and enabling
+reproducible, interoperable and extensible scientific workflows. Its activities include software engineering, testing, packaging, distribution, documentation and user training.
 
-MPCDF contributes expertise in artificial intelligence and machine learning
-for integrating experimental and simulation data, correcting systematic
-simulation errors, predicting missing data and developing predictive
-models for magnetic material properties. MPCDF also provides access to
-high-performance computing infrastructure.
+MPCDF contributes expertise in artificial intelligence and machine learning for integrating experimental and simulation data, correcting systematic simulation errors, predicting missing data and developing predictive models for magnetic material properties. MPCDF also provides access to high-performance computing infrastructure.
 
 
 `Robert Bosch GmbH <https://www.bosch.com/>`_
@@ -85,10 +68,10 @@ results of the project and to increase awareness for the benefits of data integr
 modelling for the development of materials for the European Green Deal.
 
 
-`University for Continuing Education Krems - Austria (UWK Krems) <https://www.donau-uni.ac.at/en.html>`_
+`University for Continuing Education Krems - Austria <https://www.donau-uni.ac.at/en.html>`_
 --------------------------------------------------------------------------------------------
 
-**Information:** The University for Continuing Education Krems is an Austrian university specializing in further
+**Information:** The University for Continuing Education Krems (UWK Krems) is an Austrian university specializing in further
 education for working professionals. The Department for Integrated Sensor Systems is located in Wiener Neustadt,
 Lower Austria.
 
@@ -98,10 +81,10 @@ Integrate MaMMoS software suite in EU platforms for materials simulations, and t
 demonstrator,  define benchmarks, and validate MaMMoS against benchmarks.
 
 
-`Uppsala Universitet (UU) <https://www.uu.se/en/>`_
+`Uppsala Universitet <https://www.uu.se/en/>`_
 ----------------------------------------------
 
-**Information:** Uppsala University is the oldest Nordic university and today a comprehensive research university
+**Information:** Uppsala University (UU) is the oldest Nordic university and today a comprehensive research university
 that conducts research and education at the highest level.
 
 **Role in the Project:** Uppsala University leads workpackage Multi-scale Modelling. This includes the generation
@@ -126,7 +109,7 @@ Team
     "Claas Fillies", "UWK Krems"
     "`Didier Dufeu <https://magnetometrie.cnrs.fr/utilisateurs/ddufeu/>`_", "CNRS"
     "`Edgar Bonet <https://www.researchgate.net/profile/Edgar-Bonet>`_", "CNRS"
-    "`Felix Lasthofer <https://www.donau-uni.ac.at/de/universitaet/organisation/mitarbeiterinnen/person/4295344824>`_", "UWK Krems"
+    "Felix Lasthofer", "UWK Krems"
     "Gotthard Rieger", "Siemens AG"
     "`Hans Fangohr <https://www.mpsd.mpg.de/person/109584>`_", "MPSD"
     "`Harald Özelt <https://www.donau-uni.ac.at/en/university/organization/employees/person/4295273246>`_", "UWK Krems"
